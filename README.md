@@ -17,12 +17,16 @@ I created this repository to document my ongoing self-study, hardware upgrade gu
 ### 📂 Repository Contents & Study Guides
 
 * 📘 **[Module 1: Laptop Hardware Essentials](./module-1-laptop-hardware-essentials.md)** — Core hardware, power, storage, RAM, and cooling.
-* 🖥️ **[Module 2: Displays and Visuals](./module-2-displays-and-visuals.md)** — Panel technologies, resolution, refresh rates, and troubleshooting.
+  * [Lesson 1.1 - 1.5 Jump Links](./module-1-laptop-hardware-essentials.md#lesson-11-the-anatomy-of-a-laptop-understanding-ram-storage-and-cpus) *(Includes Anatomy, Power, Storage, RAM, and CPUs)*
 
-### 📚 Self-Study Log: CompTIA A+ (Core 1)
+* 🖥️ **[Module 2: Displays and Visuals](./module-2-displays-and-visuals.md)** — Panel technologies, resolution, refresh rates, and display troubleshooting.
+  * [Lesson 2.1: Insert Exact Lesson 2.1 Title](./module-2-displays-and-visuals.md#lesson-21-insert-exact-lesson-21-title)
+  * [Lesson 2.2: Insert Exact Lesson 2.2 Title](./module-2-displays-and-visuals.md#lesson-22-insert-exact-lesson-22-title)
 
-* **Module 1 (Completed):** Covers laptop anatomy, power management, SSDs/HDDs, SO-DIMM RAM, and mobile CPUs/cooling.
-* **Module 2 (Completed):** Covers display technologies (LCD, OLED, IPS), resolution, and display troubleshooting.
+* 🔌 **[Module 3: Portability, Accessories, and Ports](./module-3-portability-accessories-and-ports.md)** — Input devices, biometrics, USB-C vs. Thunderbolt, and docking stations.
+  * [Lesson 3.1 - 3.2 Jump Links](./module-3-portability-accessories-and-ports.md#lesson-31-laptop-input-devices-keyboards-touchpads-and-biometrics) *(Includes Input Devices, Ports, and Peripherals)*
+
+
 
 
 
