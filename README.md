@@ -18,6 +18,17 @@ I created this repository to document my ongoing self-study, hardware upgrade gu
 * 📘 **[Module 1: Laptop Hardware Essentials](./module-1-laptop-hardware-essentials.md)** — Core hardware, power, storage, RAM, and cooling.
 * 🖥️ **[Module 2: Displays and Visuals](./module-2-displays-and-visuals.md)** — Panel technologies, resolution, refresh rates, and display troubleshooting.
 * 🔌 **[Module 3: Portability, Accessories, and Ports](./module-3-portability-accessories-and-ports.md)** — Input devices, biometrics, USB-C vs. Thunderbolt, and docking stations.
+* 📱 **[Module 4: Smartphones, Tablets, and Wearables](./module-4-smartphones-tablets-and-wearables.md)** — Mobile device types, E-Ink, wearables, ARM SoC architecture, and non-upgradeable parts.
+* 📡 **[Module 5: Mobile Connectivity and Syncing](./module-5-mobile-connectivity-and-syncing.md)** — Cellular/Wi-Fi/Bluetooth/NFC, email protocols (POP3, IMAP, SMTP), and cloud synchronization.
+
+### 📚 Self-Study Log: CompTIA A+ (Core 1)
+
+* **Module 1 (Completed):** Covers laptop anatomy, power management, SSDs/HDDs, SO-DIMM RAM, and mobile CPUs/cooling.
+* **Module 2 (Completed):** Covers display technologies (LCD, OLED, IPS), resolution, and display troubleshooting.
+* **Module 3 (Completed):** Covers scissor-switch keyboards, haptic touchpads, Windows Hello biometrics, Thunderbolt 4/5, and docking stations.
+* **Module 4 (Completed):** Covers tablets, E-readers, wearables, smart glasses, ARM vs. x86 architecture, and soldered mobile hardware.
+* **Module 5 (Completed):** Covers wireless standards, mobile email ports and security (OAuth 2.0, S/MIME), and data synchronization methods.
+
 
 
 
