@@ -15,17 +15,16 @@ I created this repository to document my ongoing self-study, hardware upgrade gu
 ---
 
 ### Self-Study Modules: Laptop Hardware & Architecture
-Click any link below to read my personal study notes and step-by-step guides:
+Click any link below to jump straight to that lesson inside my Module 1 guide:
 
 | Module | Topic | Status |
 | :--- | :--- | :--- |
-| **[Lesson 1.1](./lesson-1-1-laptop-anatomy.md)** | The Anatomy of a Laptop (Understanding RAM, Storage, and CPUs) | Completed |
-| **[Lesson 1.2](./lesson-1-2-powering-up.md)** | Powering Up (Laptop Batteries, AC Adapters, and Power Management) | Completed |
-| **[Lesson 1.3](./lesson-1-3-upgrading-storage.md)** | Upgrading Laptop Storage (SSDs vs. HDDs and Form Factors) | Completed |
-| **[Lesson 1.4](./lesson-1-4-expanding-memory.md)** | Expanding Laptop Memory (Understanding SO-DIMM RAM Installation) | Completed |
-| **[Lesson 1.5](./lesson-1-5-brain-and-board.md)** | The Brain and the Board (Laptop CPUs, Cooling Systems, and Motherboards) | Completed |
+| **[Lesson 1.1](./module-1-laptop-hardware-essentials.md#lesson-11-the-anatomy-of-a-laptop-understanding-ram-storage-and-cpus)** | The Anatomy of a Laptop (Understanding RAM, Storage, and CPUs) | Completed |
+| **[Lesson 1.2](./module-1-laptop-hardware-essentials.md#lesson-12-powering-up-laptop-batteries-ac-adapters-and-power-management)** | Powering Up (Laptop Batteries, AC Adapters, and Power Management) | Completed |
+| **[Lesson 1.3](./module-1-laptop-hardware-essentials.md#lesson-13-upgrading-laptop-storage-step-by-step-ssds-vs-hdds-and-form-factors)** | Upgrading Laptop Storage (SSDs vs. HDDs and Form Factors) | Completed |
+| **[Lesson 1.4](./module-1-laptop-hardware-essentials.md#lesson-14-expanding-laptop-memory-understanding-so-dimm-ram-installation)** | Expanding Laptop Memory (Understanding SO-DIMM RAM Installation) | Completed |
+| **[Lesson 1.5](./module-1-laptop-hardware-essentials.md#lesson-15-the-brain-and-the-board-laptop-cpus-cooling-systems-and-motherboards)** | The Brain and the Board (Laptop CPUs, Cooling Systems, and Motherboards) | Completed |
 
----
 
 ### Featured Practical Projects
 * **[Windows 11 Legacy Hardware Deployment]:** Documented steps to bypass hardware blocks, configure BIOS settings, and optimize system performance.
