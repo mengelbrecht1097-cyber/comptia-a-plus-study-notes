@@ -1,0 +1,51 @@
+# Lesson 1.1: The Anatomy of a Laptop (Understanding RAM, Storage, and CPUs)
+
+
+
+
+A computer has three core components that determine its speed and capability: the **CPU** (processor), **RAM** (short-term memory), and **Storage** (long-term memory).
+
+---
+
+## Computer Parts Explained
+
+| Component | Job | Analogy |
+| :--- | :--- | :--- |
+| **CPU** | Executes instructions and calculations | The brain |
+| **RAM** | Holds data for programs currently running | Your desk workspace |
+| **Storage (SSD/HDD)** | Saves files, apps, and the OS permanently | Your filing cabinet |
+| **Motherboard** | Connects everything together | The road network of the city |
+| **GPU** | Renders graphics and video | The artist |
+| **Power Supply** | Delivers electricity to all components | The electrical grid |
+
+---
+
+## 1. CPU: The Central Processing Unit
+The CPU is the brain of the computer. It fetches instructions from memory, performs arithmetic and logical operations, and sends results back—billions of times per second. Every click, every webpage load, and every spreadsheet calculation runs through the CPU.
+
+### What to Look For:
+* **Generation matters:** An Intel Core i5 6th-gen (2015) is still capable for basic tasks, while a 10th-gen or newer handles modern software with ease.
+* **Core count:** More cores help with multitasking and video work. For office use, 4 cores is the practical minimum.
+* **Clock speed:** Measured in GHz. Higher is faster, though generation architecture matters more than raw GHz.
+
+---
+
+## 2. RAM: Random Access Memory
+RAM is temporary, high-speed storage for everything the computer is actively doing. When you open a browser with 15 tabs, edit a spreadsheet, and stream music at the same time, all of that lives in RAM. When you shut down the computer, RAM clears completely.
+
+### The RAM Landscape in 2026:
+* **8GB:** Minimum for basic home and business use. Handles email, documents, and standard browsing.
+* **16GB:** The sweet spot for most users. Comfortable for multitasking, video calls, and light creative work.
+* **32GB+:** Ideal for video editors, developers, AI workloads, and power users.
+* **DDR4 vs. DDR5:** Older Ryzen 5000 series and Intel 12th–14th gen support DDR4. Newer Ryzen 7000/9000 and Intel Core Ultra 200 require DDR5. Always verify motherboard/CPU compatibility before upgrading.
+
+---
+
+## 3. Storage: SSD vs. HDD
+Storage is where everything lives permanently—the operating system, your personal files, and installed applications.
+
+### Two Main Types of Storage:
+* **SSD (Solid-State Drive):** Has no moving parts, loads Windows in seconds, and opens files near-instantly. This is the standard for any PC worth buying in 2026.
+* **HDD (Hard Disk Drive):** Uses spinning magnetic platters. It is slower, but cheaper per gigabyte, making it useful as a secondary drive for bulk storage.
+
+> **The Practical Rule:** Any computer without an SSD will feel slow—regardless of how fast the CPU is. Upgrading to an SSD is the single biggest performance boost available for an older machine.
